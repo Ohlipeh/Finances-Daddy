@@ -7,10 +7,11 @@ Sistema web de controle financeiro pessoal e empresarial desenvolvido para otimi
 ## 📸 Demonstração do Sistema
 
 * **Tela Principal / Dashboard:**
-  [print site aqui]
+  <img width="794" height="954" alt="Captura de tela 2026-08-13 203752" src="https://github.com/user-attachments/assets/85705cab-b4db-4244-abcd-dc95b74a6cfc" />
 
 * **Formulário de Movimentações:**
-  [print site aqui]
+  <img width="794" height="945" alt="Captura de tela 2026-08-13 203819" src="https://github.com/user-attachments/assets/25370c23-34eb-4661-9d60-3362fd91c8e5" />
+
 
 ---
 
